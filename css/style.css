@@ -1,9 +1,13 @@
 /*GENERAL*/
 :root {
-  --main-color: #E44444; /* var(--main-color) */
-  --second-color: #CD487B; /* var(--second-color) */
-  --light-grey-color: #EDEDED; /* var(--light-grey-color) */
-  --drak-grey-color: #4B4B4B; /* var(--drak-grey-color) */
+	--main-color: #E44444;
+	/* var(--main-color) */
+	--second-color: #CD487B;
+	/* var(--second-color) */
+	--light-grey-color: #EDEDED;
+	/* var(--light-grey-color) */
+	--drak-grey-color: #4B4B4B;
+	/* var(--drak-grey-color) */
 }
 
 body {
@@ -17,7 +21,7 @@ body {
 	max-width: 1440px;
 }
 
-h2, 
+h2,
 h3 {
 	font-family: 'Archivo', sans-serif;
 	font-style: normal;
@@ -26,7 +30,6 @@ h3 {
 h2 {
 	text-align: center;
 }
-
 
 /*HEADER*/
 header {
@@ -63,16 +66,13 @@ h1 {
 	color: white;
 }
 
-
-
 /*CONTENT*/
 section {
 	padding-bottom: 80px;
 	padding-top: 80px;
 }
 
-h2
-{
+h2 {
 	font-weight: 900;
 	font-size: 35px;
 	line-height: 38px;
@@ -126,7 +126,7 @@ p {
 .whiteContentSection h2,
 .whiteContentSection h3,
 .whiteContentSection p {
-	color:  white;
+	color: white;
 }
 
 .textCenter {
@@ -141,25 +141,19 @@ p {
 .button {
 	margin: 20px 0px;
 	padding: 28px 40px;
-
 	background-color: white;
-
 	border-style: solid;
 	border-width: 2px;
 	border-radius: 5px;
-
 	box-sizing: border-box;
-
 	font-family: 'Archivo';
 	font-style: normal;
 	font-weight: 600;
 	font-size: 16px;
 	line-height: 17px;
-
 	display: flex;
 	align-items: center;
 	justify-content: center;
-
 	text-decoration: none;
 }
 
@@ -170,7 +164,7 @@ p {
 
 .buttonMainColor {
 	color: var(--main-color);
-	border-color: var(--main-color); 
+	border-color: var(--main-color);
 }
 
 .buttonSecondColor {
